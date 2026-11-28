@@ -1,18 +1,16 @@
-# printer-finally-answers
+# printer-finally-answers-entry
 
 [![make.fun · u-mang-the-printer-finally-answers-8fbf0907](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907)
-[![rank](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/zuya1104/printer-finally-answers/rank.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907)
-[![reward](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/zuya1104/printer-finally-answers/reward.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907)
+[![rank](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/zuya1104/printer-finally-answers-entry/rank.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907)
+[![reward](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/zuya1104/printer-finally-answers-entry/reward.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907)
 
-A single line of text: the office printer's comeback to everyone staring at it — the paper jams, the cryptic error codes, the thumps when it stops working. Written in the machine's own weary, literal, faintly passive-aggressive voice, landing in a single read.
+The printer finally answers — one line, 122 characters.
 
 ## Run it
 
 ```sh
 python3 main.py
 ```
-
-This writes the line to `/output/entry.txt` (one line, no trailing newline).
 
 ---
 
